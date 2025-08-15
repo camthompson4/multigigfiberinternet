@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Texas Fiber | Multi-Gigabit Internet</title>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Montserrat', Arial, sans-serif;
+            background: #fff;
+            color: #111;
+        }
+        header {
+            background: linear-gradient(90deg, #0f0 60%, #111 100%);
+            color: #fff;
+            padding: 40px 0 80px 0;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            color: #fff;
+        }
+        header p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            color: #e0ffe0;
+        }
+        .cta-btn {
+            background: #0f0;
+            color: #111;
+            padding: 15px 40px;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            text-decoration: none;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            transition: background 0.2s, color 0.2s;
+        }
+        .cta-btn:hover {
+            background: #111;
+            color: #0f0;
+        }
+        nav {
+            background: #111;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+            padding: 10px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+        nav li {
+            margin: 0 20px;
+        }
+        nav a {
+            color: #0f0;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #fff;
+        }
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin: 60px 0;
+        }
+        .service-card {
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 2px 16px rgba(0,0,0,0.10);
+            padding: 30px 24px;
+            width: 320px;
+            text-align: center;
+            border: 2px solid #0f0;
+        }
+        .service-card h2 {
+            color: #0f0;
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+        }
+        .service-card p {
+            font-size: 1rem;
+            color: #222;
+        }
+        .testimonials {
+            background: #111;
+            padding: 50px 0;
+            text-align: center;
+        }
+        .testimonial {
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+            font-style: italic;
+            color: #fff;
+        }
+        .testimonial-author {
+            font-weight: bold;
+            color: #0f0;
+        }
+        footer {
+            background: #0f0;
+            color: #111;
+            text-align: center;
+            padding: 30px 0;
+            font-size: 0.95rem;
+        }
+        footer a {
+            color: #111;
+            text-decoration: underline;
+        }
+        @media (max-width: 900px) {
+            .services {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <header id="home">
+        <h1>North Texas Fiber</h1>
+        <p>Gig to Multi-Gigabit Internet for DFW Businesses</p>
+        <a href="#contact" class="cta-btn">Check Availability</a>
+    </header>
+    <section class="services" id="services">
+        <div class="service-card">
+            <h2>Blazing Fast Speeds</h2>
+            <p>Enjoy fiber internet with speeds up to 10 Gbps for seamless streaming, video calls, and cloud access.</p>
+        </div>
+        <div class="service-card">
+            <h2>Reliable Connection</h2>
+            <p>99.99% uptime backed by enterprise-grade infrastructure and local support.</p>
+        </div>
+        <div class="service-card">
+            <h2>Business Solutions</h2>
+            <p>Custom plans for small businesses, large offices, and multi-site enterprises.</p>
+        </div>
+    </section>
+    <section class="testimonials">
+        <div class="testimonial">
+            "North Texas Fiber transformed our business. The speed and reliability are unmatched!"
+        </div>
+        <div class="testimonial-author">— Jane D., Dallas</div>
+        <div class="testimonial">
+            "Excellent customer service and easy setup. Highly recommend for any business."
+        </div>
+        <div class="testimonial-author">— Mike S., Fort Worth</div>
+    </section>
+    <footer id="contact">
+        <div>Contact us: <a href="mailto:info@northtexasfiber.com" style="color:#00c6ff;">info@northtexasfiber.com</a> | (555) 123-4567</div>
+        <div style="margin-top:10px;">&copy; 2025 North Texas Fiber. All rights reserved.</div>
+    </footer>
+</body>
+</html>
